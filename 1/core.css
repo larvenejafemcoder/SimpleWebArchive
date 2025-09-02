@@ -1,0 +1,152 @@
+/* core.css - Portfolio Styling (2025) */
+
+/* Reset some basics */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f9f9fb;
+}
+
+/* Header / Hero */
+header {
+  background: #111;
+  color: #fff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header h2 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  color: #bbb;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease-in;
+}
+
+nav ul li a:hover {
+  color: #1abc9c;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* About */
+#about p {
+  font-size: 1.1rem;
+  max-width: 700px;
+}
+
+/* Skills */
+#skills ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+#skills li {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Projects */
+#projects article {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+#projects h3 {
+  margin-bottom: 10px;
+}
+
+#projects a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #1abc9c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#projects a:hover {
+  text-decoration: underline;
+}
+
+/* Experience */
+#experience article {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-left: 4px solid #1abc9c;
+  background: #fff;
+  border-radius: 6px;
+}
+
+/* Contact */
+#contact p {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+#contact a {
+  color: #1abc9c;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #bbb;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
